@@ -1,0 +1,2 @@
+requests>=2.31.0\nloguru==0.7.2\ngoogle-generativeai>=0.7.2\ngroq>=0.8.0\npillow>=10.4.0\npyinstaller==6.6.3\nhttpx>=0.27.0\nrich>=13.7.1\nPySide6>=6.7\nmarkdown>=3.6
+PySide6>=6.7
